@@ -1,4 +1,6 @@
-import { useState } from "react";
+import { Link } from "react-router-dom";
+
+<Link to={`/etudiants/${etudiant.id}`}>Voir détails</Link>
 
 
 function StudentCard(props) {
