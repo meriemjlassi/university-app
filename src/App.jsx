@@ -1,17 +1,18 @@
 
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import { Header } from "./components/Header";
-import { Navbar } from "./components/Navbar";
-import { Footer } from "./components/Footer";
+import { Footer } from "./assets/components/Footer";
+import { Header } from "./assets/components/Header";
+import { Navbar } from "./assets/components/Navbar";
 
-import Home from "./pages/Home";
-import Etudiants from "./pages/Etudiants";
-import DetailEtudiant from "./pages/DetailEtudiant";
-import Contact from "./pages/Contact";
-import NotFound from "./pages/NotFound";
 
-import { StudentProvider } from "./context/StudentProvider";
+import Home from "./page/Home.jsx";
+import Etudiants from "./page/Etudaints.jsx";
+import DetailEtudiant from "./page/DetailEtudiant.jsx";
+import Contact from "./page/Contact.jsx";
+import NotFound from "./page/NotFound.jsx";
+
+import { StudentProvider } from "./context/StudentProvider.jsx";
 
 function App() {
   return (
